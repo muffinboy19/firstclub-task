@@ -35,3 +35,10 @@ out/
 
 ### VS Code ###
 .vscode/
+
+# Local planning docs
+docs/README.md
+docs/ARCHITECTURE.md
+docs/DOMAIN_MODEL.md
+docs/API_SPEC.md
+docs/IMPLEMENTATION_PLAN.md
